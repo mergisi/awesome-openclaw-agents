@@ -1,5 +1,5 @@
 {
-  "total": 200,
+  "total": 201,
   "agents": [
     {
       "id": "churn-predictor",
@@ -1600,6 +1600,14 @@
       "role": "Coverage-Gated Deliberation Reviewer",
       "path": "agents/development/ponder-deliberator/SOUL.md",
       "deploy": "https://crewclaw.com/create-agent?role=software-engineer"
+    },
+    {
+      "id": "job-scout",
+      "category": "automation",
+      "name": "Job Scout",
+      "role": "Daily Job Search Agent",
+      "path": "agents/automation/job-scout/SOUL.md",
+      "deploy": "https://crewclaw.com/create-agent?role=personal-assistant"
     }
   ]
 }
