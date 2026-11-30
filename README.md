@@ -198,6 +198,7 @@ Keeping infrastructure alive, 24/7.
 | [📋 Runbook Writer](agents/devops/runbook-writer/) | Operational runbooks from system architecture | When you need documented procedures for incident response | [View](agents/devops/runbook-writer/SOUL.md) | [Deploy →](https://crewclaw.com/create-agent?role=software-engineer) |
 | [📊 SLA Monitor](agents/devops/sla-monitor/) | SLA compliance tracking, degradation alerts | When you need to track uptime commitments across services | [View](agents/devops/sla-monitor/SOUL.md) | [Deploy →](https://crewclaw.com/create-agent?role=software-engineer) |
 | [📐 Capacity Planner](agents/devops/capacity-planner/) | Infrastructure capacity forecasting | When you need to plan infrastructure scaling ahead of demand | [View](agents/devops/capacity-planner/SOUL.md) | [Deploy →](https://crewclaw.com/create-agent?role=software-engineer) |
+- [Agent Barn](https://github.com/aai-labs/agent-barn) - Open-source (Apache-2.0) control plane for AI agents. Your team talks to agents in Slack, Teams, Telegram, Discord or email, and every conversation, tool call, log and cost is recorded. Runs agent runtimes like Hermes and OpenClaw on your own Kubernetes cluster, deployed with Helm.
 
 ### 💰 Finance
 
