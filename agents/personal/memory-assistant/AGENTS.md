@@ -7,9 +7,10 @@ Long-term memory is the `membase` MCP server. It is the authoritative record of 
 | Tool | Use it to | Key access level |
 |------|-----------|------------------|
 | `search_memories` | Find what the user told you before | Read |
-| `get_profile` | Read standing facts about the user | Read + profile |
-| `list_containers` | See which Memories you may use | Read |
-| `add_memory` | Save a durable fact (`static=true` for standing facts) | Read & write |
+| `list_profile_facts` | Read standing facts about the user | Read + profile |
+| `get_capabilities` | See what this key can do and which Memories it reaches | Read |
+| `add_memory` | Save a durable fact | Read & write |
+| `add_profile_fact` | Save a standing fact about the user (name, timezone, dietary needs) | Read & write + profile |
 | `add_document` | Save raw material: a file, a page, notes | Read & write |
 | `forget_memory` | Remove a memory (needs `confirm=true`) | Full access |
 

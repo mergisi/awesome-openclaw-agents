@@ -17,7 +17,7 @@ Most assistants forget everything when the session ends. Mnemo doesn't:
 ### 1. Install the Membase CLI
 
 ```bash
-pip install unibaseio-membase    # Python 3.10+, provides `membase mcp`
+pip install membase-ai    # Python 3.10+, provides `membase mcp`
 ```
 
 ### 2. Create a Membase developer key
@@ -49,7 +49,7 @@ Add to `~/.openclaw/agents/memory-assistant/agent/mcp.json`:
 }
 ```
 
-**Keep memory on your machine instead:** `pip install 'unibaseio-membase[local]'` (Python 3.12 or 3.13), then use `"args": ["--local", "mcp"]` and `"env": { "OPENAI_API_KEY": "sk-..." }`. Memory is stored in `~/.membase`; the same tools work in both modes.
+**Keep memory on your machine instead:** `pip install 'membase-ai[local]'` (Python 3.12 or 3.13), then use `"args": ["--local", "mcp"]` and `"env": { "OPENAI_API_KEY": "sk-..." }`. Memory is stored in `~/.membase`; the same tools work in both modes.
 
 Full setup for other clients: [Membase MCP docs](https://docs.membase.com/connect/clients/membase-mcp/).
 
@@ -109,8 +109,9 @@ Noted: you prefer aisle seats.
 | Tool | What it does | Key access level |
 |------|--------------|------------------|
 | `search_memories` | Recall what you told it before | Read |
-| `get_profile` | Read standing facts about you | Read + profile |
+| `list_profile_facts` | Read standing facts about you | Read + profile |
 | `add_memory` | Save a durable fact | Read & write |
+| `add_profile_fact` | Save a standing fact about you (name, timezone, dietary needs) | Read & write + profile |
 | `add_document` | Save a file, page or notes | Read & write |
 | `forget_memory` | Remove a memory, after you confirm | Full access |
 
@@ -129,4 +130,4 @@ Noted: you prefer aisle seats.
 
 ## Author
 
-Created by the [Membase](https://github.com/unibaseio/membase) team
+Created by the [Membase](https://github.com/membaseai/membase) team
