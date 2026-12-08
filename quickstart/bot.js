@@ -27,13 +27,13 @@ bot.on("message", async (msg) => {
 
   try {
     const response = await anthropic.messages.create({
-      model: process.env.MODEL || "claude-sonnet-4-20250514",
-      max_tokens: 1024,
+      model: process.env.MODEL || "claude-sonnet-5-5",
+      max_tokens: 4096,
       system: soulMd,
       messages: history,
     });
 
-    const reply = response.content[0].text;
+    const reply = response.content.find((b) => b.type === "text")?.text ?? "";
     history.push({ role: "assistant", content: reply });
     bot.sendMessage(chatId, reply, { parse_mode: "Markdown" });
   } catch (err) {
