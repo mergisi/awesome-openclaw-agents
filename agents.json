@@ -1,5 +1,5 @@
 {
-  "total": 200,
+  "total": 201,
   "agents": [
     {
       "id": "churn-predictor",
@@ -1600,6 +1600,14 @@
       "role": "Coverage-Gated Deliberation Reviewer",
       "path": "agents/development/ponder-deliberator/SOUL.md",
       "deploy": "https://crewclaw.com/create-agent?role=software-engineer"
+    },
+    {
+      "id": "tivrin-talent-scout",
+      "category": "hr",
+      "name": "Tivrin Talent Scout",
+      "role": "Zero-PII Blind Shortlist & Salary Intelligence Specialist",
+      "path": "agents/hr/tivrin-talent-scout/SOUL.md",
+      "deploy": "https://crewclaw.com/create-agent?role=personal-assistant"
     }
   ]
 }
