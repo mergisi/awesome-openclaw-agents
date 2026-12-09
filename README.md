@@ -615,6 +615,7 @@ Model Context Protocol servers to extend agent capabilities.
 | mcp-twitter | Twitter/X posting |
 | mcp-discord | Discord bot integration |
 | mcp-linear | Linear issue tracking |
+| mcp-floo | Floo: build and run production web apps (hosting, Postgres, auth, scheduled jobs, storage) via remote Streamable HTTP at https://api.getfloo.com/mcp (Bearer FLOO_KEY) |
 
 ---
 
