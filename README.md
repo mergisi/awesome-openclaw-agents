@@ -271,6 +271,7 @@ Building teams that work.
 | [🚪 Exit Interview](agents/hr/exit-interview/) | Structured exit interviews, retention insights | When you need to understand why employees are leaving | [View](agents/hr/exit-interview/SOUL.md) | [Deploy →](https://crewclaw.com/create-agent?role=personal-assistant) |
 | [🎁 Benefits Advisor](agents/hr/benefits-advisor/) | Benefits Q&A, policy guidance | When employees have questions about benefits and policies | [View](agents/hr/benefits-advisor/SOUL.md) | [Deploy →](https://crewclaw.com/create-agent?role=personal-assistant) |
 | [💰 Compensation Benchmarker](agents/hr/compensation-benchmarker/) | Salary data, market rate analysis | When you need data-driven compensation recommendations | [View](agents/hr/compensation-benchmarker/SOUL.md) | [Deploy →](https://crewclaw.com/create-agent?role=personal-assistant) |
+| [🎯 Tivrin Talent Scout](agents/hr/tivrin-talent-scout/) | Zero-PII blind shortlists, stated-pay benchmarks, direct ATS MCP | When hiring without resume spam or benchmarking live salaries | [View](agents/hr/tivrin-talent-scout/SOUL.md) | [Deploy →](https://crewclaw.com/create-agent?role=personal-assistant) |
 
 ### 🎨 Creative
 
