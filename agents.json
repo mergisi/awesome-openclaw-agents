@@ -1,5 +1,5 @@
 {
-  "total": 200,
+  "total": 201,
   "agents": [
     {
       "id": "churn-predictor",
@@ -1600,6 +1600,14 @@
       "role": "Coverage-Gated Deliberation Reviewer",
       "path": "agents/development/ponder-deliberator/SOUL.md",
       "deploy": "https://crewclaw.com/create-agent?role=software-engineer"
+    },
+    {
+      "id": "seo-aeo-growth-agent",
+      "category": "marketing",
+      "name": "SEO & AEO Growth Agent",
+      "role": "Full-Loop SEO, Google Search Console & AI Search (AEO) Growth Agent",
+      "path": "agents/marketing/seo-aeo-growth-agent/SOUL.md",
+      "deploy": "https://crewclaw.com/create-agent?role=seo-specialist"
     }
   ]
 }
