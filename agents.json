@@ -1600,6 +1600,14 @@
       "role": "Coverage-Gated Deliberation Reviewer",
       "path": "agents/development/ponder-deliberator/SOUL.md",
       "deploy": "https://crewclaw.com/create-agent?role=software-engineer"
+    },
+    {
+      "id": "mobile-phone-agent",
+      "category": "automation",
+      "name": "Mobile Phone Agent",
+      "role": "Native iOS & Android App Automation Agent",
+      "path": "agents/automation/mobile-phone-agent/SOUL.md",
+      "deploy": "https://crewclaw.com/create-agent"
     }
   ]
 }

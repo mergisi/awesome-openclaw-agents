@@ -434,6 +434,7 @@ Set it and forget it. Agents that work while you sleep.
 | [✈️ Flight Scraper](agents/automation/flight-scraper/) | Flight deals, price drop alerts | When you want the cheapest flights found automatically | [View](agents/automation/flight-scraper/SOUL.md) | [Deploy →](https://crewclaw.com/create-agent?role=personal-assistant) |
 | [🌙 Overnight Coder](agents/automation/overnight-coder/) | Autonomous coding, PRs by morning | When you want code written while you sleep | [View](agents/automation/overnight-coder/SOUL.md) | [Deploy →](https://crewclaw.com/create-agent?role=software-engineer) |
 | [💬 Discord Business](agents/automation/discord-business/) | Full business ops via Discord | When you run your business through Discord | [View](agents/automation/discord-business/SOUL.md) | [Deploy →](https://crewclaw.com/create-agent?role=personal-assistant) |
+| [📱 Mobile Phone Agent](agents/automation/mobile-phone-agent/) | Native iOS & Android app automation via Lusor | When you want OpenClaw to read and operate real mobile apps | [View](agents/automation/mobile-phone-agent/SOUL.md) | [Deploy →](https://crewclaw.com/create-agent) |
 
 ---
 
@@ -615,6 +616,7 @@ Model Context Protocol servers to extend agent capabilities.
 | mcp-twitter | Twitter/X posting |
 | mcp-discord | Discord bot integration |
 | mcp-linear | Linear issue tracking |
+| [lusor](https://github.com/lusor-ai/lusor) | Real iOS and Android app automation via local CLI or hosted MCP server (`mcp.lusor.ai/mcp`) |
 
 ---
 
