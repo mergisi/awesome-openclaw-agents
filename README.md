@@ -647,6 +647,7 @@ Utilities and helpers for working with OpenClaw.
 | [agents.json](agents.json) | Machine-readable index of all agent templates |
 | agent-validator | Validate SOUL.md syntax |
 | mcp-tester | Test MCP server connections |
+| [Gold VM Manager](https://github.com/wbw20000/gold-vm-manager) | Isolated VMs that run Claude Code and Codex agents with their own proxy exit and file fence |
 
 ---
 
