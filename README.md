@@ -648,6 +648,7 @@ Utilities and helpers for working with OpenClaw.
 | agent-validator | Validate SOUL.md syntax |
 | mcp-tester | Test MCP server connections |
 
+| [openclaw-doctor-lite](https://github.com/RevenueClaw/openclaw-doctor-lite) | Read-only pre-flight health check for OpenClaw installs |
 ---
 
 ## Security
