@@ -155,6 +155,7 @@ Running operations without the overhead.
 
 | Agent | Specialty | When to Use | SOUL.md | Deploy |
 |-------|-----------|-------------|---------|--------|
+| [🎯 traxy GTM Prospector](agents/business/traxy-gtm-prospector/) | Find B2B leads, ICP prospecting MCP workflows, LinkedIn and email outbound | B2B teams automating outbound prospecting | [View](agents/business/traxy-gtm-prospector/SOUL.md) | [Docs](https://docs.traxy.ai/integrations/ai-clients) |
 | [📊 Radar](agents/business/radar/) | Data analysis, insights generation | When you need daily business metrics and trend analysis | [View](agents/business/radar/SOUL.md) | [Deploy →](https://crewclaw.com/create-agent?role=data-analyst) |
 | [🎧 Compass](agents/business/customer-support/) | Ticket triage, response drafting, escalation | When support volume is growing faster than your team | [View](agents/business/customer-support/SOUL.md) | [Deploy →](https://crewclaw.com/create-agent?role=customer-support) |
 | [💼 Pipeline](agents/business/sales-assistant/) | Lead scoring, outreach, pipeline reports | When you need automated lead qualification and follow-ups | [View](agents/business/sales-assistant/SOUL.md) | [Deploy →](https://crewclaw.com/create-agent?role=sales-assistant) |
