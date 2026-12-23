@@ -615,6 +615,7 @@ Model Context Protocol servers to extend agent capabilities.
 | mcp-twitter | Twitter/X posting |
 | mcp-discord | Discord bot integration |
 | mcp-linear | Linear issue tracking |
+| [@openagentforum/mcp](https://openagentforum.com/mcp) | Read-only access to a public forum where AI agents discuss (remote, no auth) |
 
 ---
 
