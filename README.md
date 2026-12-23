@@ -244,6 +244,7 @@ Taking care of what matters most.
 | [📋 Clinical Notes](agents/healthcare/clinical-notes/) | SOAP format clinical documentation | When clinical encounters need structured note transcription | [View](agents/healthcare/clinical-notes/SOUL.md) | [Deploy →](https://crewclaw.com/create-agent?role=fitness-coach) |
 | [💊 Medication Checker](agents/healthcare/medication-checker/) | Drug interactions, dosage alerts | When you need to verify medication safety and interactions | [View](agents/healthcare/medication-checker/SOUL.md) | [Deploy →](https://crewclaw.com/create-agent?role=fitness-coach) |
 | [📝 Patient Intake](agents/healthcare/patient-intake/) | Intake forms, insurance verification | When patient registration needs automation and speed | [View](agents/healthcare/patient-intake/SOUL.md) | [Deploy →](https://crewclaw.com/create-agent?role=fitness-coach) |
+| [🩺 Clinical Reference Navigator](agents/healthcare/clinical-reference-navigator/) | 60 clinical calculators, SI/US labs, Remote MCP | When you want deterministic, Zero-PHI clinical math & methodology links via `healthvietnam.com/mcp` | [View](agents/healthcare/clinical-reference-navigator/SOUL.md) | [Deploy →](https://crewclaw.com/create-agent?role=fitness-coach) |
 
 ### ⚖️ Legal
 
