@@ -615,6 +615,7 @@ Model Context Protocol servers to extend agent capabilities.
 | mcp-twitter | Twitter/X posting |
 | mcp-discord | Discord bot integration |
 | mcp-linear | Linear issue tracking |
+| [taskade](https://github.com/taskade/mcp) | Taskade projects, tasks, AI agents and automations (hosted server, OAuth) |
 
 ---
 
